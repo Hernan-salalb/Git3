@@ -21,4 +21,8 @@ public class Init {
 	public static void saluda2() {
 		System.out.println("Saludo 2");
 	}
+	
+	private static void saluda3() {
+		System.out.println("Saludo 3");
+	}
 }
