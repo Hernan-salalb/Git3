@@ -10,7 +10,10 @@ public class Init {
 			num++;
 			
 		}
-
+		saluda2();
 	}
 
+	public static void saluda2() {
+		System.out.println("Saludo 2");
+	}
 }
